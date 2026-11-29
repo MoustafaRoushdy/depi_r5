@@ -3,3 +3,17 @@ Install a release from nginx chart
 1. helm repo add <reponame> <repourl>
 2. helm repo update 
 3. helm install <releasename> <reponame>/<chartname> 
+
+
+Upgrade your nginx release to have 5 replicas
+1. you need to know which value to set => online docs
+helm show values <chartname> 
+2. helm upgrade <release name> <reponame>/<chartname> --version=<chartversion>
+
+3. helm upgrade --install <release name> <reponame>/<chartname> --version=<chartversion>
+
+
+try to roll back
+4. helm  list revisions  => helm history <release name> 
+5. helm rollback <release name> 
+6. helm rollback <releasename> <revision> => to rollback to a specfic revision 
