@@ -17,3 +17,8 @@ try to roll back
 4. helm  list revisions  => helm history <release name> 
 5. helm rollback <release name> 
 6. helm rollback <releasename> <revision> => to rollback to a specfic revision 
+
+
+
+1. uinstall your nginx release => helm uninstall <release name> 
+2. to remove a repo => helm repo remove <reponame> 
