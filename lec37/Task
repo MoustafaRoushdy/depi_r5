@@ -2,4 +2,4 @@ Install Helm using "curl https://raw.githubusercontent.com/helm/helm/main/script
 Install a release from nginx chart 
 1. helm repo add <reponame> <repourl>
 2. helm repo update 
-3. helm repo install <releasename> <reponame>/<chartname> 
+3. helm install <releasename> <reponame>/<chartname> 
