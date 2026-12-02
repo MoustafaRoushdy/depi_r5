@@ -5,7 +5,7 @@ metadata:
     app: app01
   name: app01
 spec:
-  replicas: 3
+  replicas: 4
   selector:
     matchLabels:
       app: app01
