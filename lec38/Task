@@ -1,0 +1,17 @@
+kubectl create ns argo-cd
+helm repo add argo https://argoproj.github.io/argo-helm
+helm install argo-cd argo/argo-cd
+
+1. IF you are done with k8s task
+  a. create a new app in argocd 
+  b. app name should be "task38"
+  c. project name => default
+  d. sync policy auto
+  e. repo url => your repo url 
+  f. revision => HEAD
+  g. path => your manifst files path
+  h. cluster url => choose kubernest.default.svc 
+  i. namespace => default
+
+2. IF not, please use https://github.com/MoustafaRoushdy/depi_r5
+   path: lec17
