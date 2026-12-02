@@ -1,6 +1,6 @@
 kubectl create ns argo-cd
 helm repo add argo https://argoproj.github.io/argo-helm
-helm install argo-cd argo/argo-cd
+helm install argo-cd argo/argo-cd -n argo-cd
 
 1. IF you are done with k8s task
   a. create a new app in argocd 
