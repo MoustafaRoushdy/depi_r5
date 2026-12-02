@@ -1,0 +1,38 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: app01
+  name: app01
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: app01
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: app01
+    spec:
+      containers:
+      - image: moustafaroushdy/php:0.1
+        name: php
+        env:
+        - name: DB_HOST
+          valueFrom:
+            secretKeyRef:
+              name: db-cred
+              key: DB_HOST 
+        - name: DB_USER 
+          valueFrom:
+            secretKeyRef:
+              name: db-cred
+              key: DB_USER 
+        - name: DB_PASS 
+          valueFrom:
+            secretKeyRef:
+              name: db-cred
+              key: DB_PASS 
+        resources: {}
+status: {}
